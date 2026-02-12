@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card{
+            height: 200px;
+            width: 300px;
+            border: 1px solid black;
+            overflow: hidden;
+        }
+        img{
+            height: 100px;
+            width: 100%;
+            object-fit: cover;
+        }
+        .card:hover img{
+            /* transform: scaleX(1.2); */
+            transform: skew(120deg);
+        }
+        p{
+            padding: 5px;
+        }
+        .sharpen{
+            height: 10px;
+            width: 100px;
+            background-color: pink;
+            border: 1px solid rgb(244, 76, 104);
+            margin: 100px;
+            transform: skew(210deg);
+
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="./image/img4.JPG" alt="">
+        <p>Lorem ipsum dolor sit amet consectetur adipisit. Laboriosam in sint sit atque quis ea amet hic reiciendis neque, iste porro sequi, dignissimos ipsa enim, aliodit assumenda! </p>
+    </div>
+    <div class="sharpen"></div>
+</body>
+</html>

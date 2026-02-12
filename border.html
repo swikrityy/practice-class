@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            border-color: antiquewhite;
+            border-width:2px;
+            border-style: dashed;
+            color: rgb(214, 227, 223);
+            background-color: plum;
+        }
+        .box1{
+            border-style: dashed;
+            /* hamle yeha sab bottom left right top bottom sab garna sakinxa  */
+            border-top: 3px solid pink;
+        }
+        .box2{
+            border-style: dotted;
+        }
+        .box3{
+            border-style: double;
+            border-width: 5px;
+        }
+        .box4{
+            border-style: solid;
+        }
+        .box5{
+            border-style: groove;
+        }
+        .box6{
+            border-style: inset;
+        }
+        .box7{
+            border-style: outset;
+        }
+        .box8{
+            height: 50px;
+            border-style: solid;
+            /* border radius garda keri eauta matra diye sab lai apply garxa, 2nd lai diagonally garxa third le third lai matra change garxa vane fourth le fourthlai garxa */
+            border-radius:40px ;
+        }
+        .box9{
+            height: 50px;
+            border-style: solid;
+            border-radius:40px 10px ;
+        }
+        .box10{
+            height: 50px;
+            border-style: solid;
+            border-radius:40px 10px 170px ;
+        }
+        .box11{
+            height: 50px;
+            border-style: solid;
+            border-radius:40px 10px 170px 80px ;
+        }
+        .img{
+            border-radius: 50%;
+            height: 100px;
+            height: 100px;
+        }
+        #span p{
+            background-color: aqua;
+        }
+        #div p{
+            background-color: aqua;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div class="box box1">
+        this one is dashed
+
+    </div> <br>
+    <div class="box box2">
+        this one is dotted
+
+    </div> <br>
+    <div class="box box3">
+        this one is double
+
+    </div> <br>
+    <div class="box box4">
+        this one is solid
+
+    </div> <br>
+    <div class="box box5">
+        This one is grooved
+
+    </div> <br>
+    <div class="box box6">
+     This one is inset
+    </div><br>
+    <div class="box box7">
+     This one is outset
+    </div><br>
+
+    <div class="box box8">
+    ......this one is only for one border when done
+    </div>
+     <div class="box box9">
+    ......this one is only for two border when done
+    </div>
+     <div class="box box10">
+    ......this one is only for three border when done
+    </div>
+    <div class="box box11">
+    ......this one is only for four border when done
+    </div>
+    
+
+    <!-- for image -->
+     <img src="./image/img1.JPG" alt="" class="img">
+     <span id="span">
+        <p>Lorem ipsum, d</p>
+    </span>
+    <div id="div">
+        <p>L Autem.</p>
+    </div>
+
+</body>
+</html>

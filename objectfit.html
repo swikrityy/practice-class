@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #image{
+            height: 400px;
+            width: 230px;
+            border: 1px solid black;
+        }
+        #image .image1{
+            height: 100%;
+            width: 100%;
+            object-fit: contain;
+        }
+         #image .image2{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+         }
+         #image .image3{
+            height: 100%;
+            width: 100%;
+            object-fit:fill;
+         }
+          #image .image4{
+            height: 100%;
+            width: 100%;
+            object-fit:scale-down;
+         }
+    </style>
+</head>
+<body>
+    <h1>contain</h1>
+    <div id="image">
+      <img src="./image/img1.JPG" alt="" class="image1">
+    </div>
+    <h1>cover</h1>
+    <div id="image">
+     <img src="./image/img1.JPG" alt="" class="image2">
+    </div>
+    <h1>fill</h1>
+    <div id="image">
+      <img src="./image/img1.JPG" alt="" class="image3">
+    </div>
+    <h1>scaledown</h1>
+    <div id="image">
+    <img src="./image/img1.JPG" alt="" class="image3">
+    
+    </div>
+    
+</body>
+</html>

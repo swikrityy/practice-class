@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form</title>
+<link rel="stylesheet" href="./html.css">
+
+</head>
+<body>
+ 
+<div class="form-section">
+    <form action="" class="Contact-form" onsubmit="return validateForm()">
+
+       
+        <label>Name</label>
+        <h3 id="errormsg"></h3>
+        <input type="text" placeholder="Enter Your Name" id="name" value="">
+
+        <label>Email</label>
+        <h3 id="errormsg1"></h3>
+        <input placeholder="Enter Your Email" id="email" value="">
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter Your Password" id="password" value="">
+
+        <label>number</label>
+         <h3 id="errormsg2"></h3>
+        <input type="number" placeholder="Enter your number" id="number">
+
+        <label> Date</label>
+        <input type="date" id="date">
+
+        <label>Message</label>
+        <h3 id="errormsg3"></h3>
+        <textarea rows="5" placeholder="Write your message here..." id="message" ></textarea>
+
+        <button type="submit" id="buttton">Submit</button>
+    </form>
+    <script>
+        function validateForm(){
+            let name=document.getElementById('name').value;
+            let email=document.getElementById('email').value;
+            let number=document.getElementById('number').value;
+            let message=document.getElementById('message').value;
+            let errormsg=document.getElementById('errormsg');
+            let errormsg1=document.getElementById('errormsg1');
+            let errormsg2=document.getElementById('errormsg2');
+            let emailpattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            let numberpattern=/^[0-9]{10}$/;
+            
+            let valid=true;
+            if(name===""){
+                errormsg.innerHTML="Enter your name *";
+                valid=false;
+            }
+            if(email===""){
+                errormsg1.innerHTML="Enter your Email *";
+                valid= false;
+            }
+            if (!email.match(emailpattern)){
+                errormsg1.innerHTML="Enter valid email";
+                valid=false;
+            }
+            if(number===""){
+                errormsg2.innerHTML="Enter your Number *";
+                valid=false;
+            }
+            if (!number.match(numberpattern)){
+                errormsg2.innerHTML="Enter valid number";
+                valid=false;
+            }
+
+            if(message.length<10){
+                errormsg3.innerHTML="Words must be larger than 10 *";
+                valid=false;
+
+            }
+            return valid;
+        }
+
+           
+            
+        
+         
+    </script>
+</div>
+ <!-- <H1>BHOK. LAGYO</H1> -->
+</body>
+</html>

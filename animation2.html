@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    img{
+        height: 200px;
+        width: 200px;
+        object-fit: cover;
+        animation-name: rotate;
+        animation-duration: 3s;
+        animation-iteration-count: infinite;
+        
+    }
+    @keyframes rotate{
+        0%{
+            border-radius: 50%;
+            transform: translateX(120px);
+        }
+        30%{
+            /* margin: 10px solid green; */
+            transform: scale(0.3);
+        }
+        60%{
+         transform: translateY(320px);
+        }
+        70%{
+            border-radius: 20%;
+        }
+    }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+       <img src="./image/img4.JPG" alt="">
+    </div>
+</body>
+</html>

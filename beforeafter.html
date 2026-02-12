@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* p:before{
+            content: '★';
+            color: rgb(4, 52, 26);
+            border: 1px solid rgb(9, 47, 25);
+            padding: 5px;
+            border-radius: 50%;
+            margin: 4px;
+            display:inline-block;
+
+
+        }
+        p{
+            line-height: 0.8cm;
+        } */
+            .image-wrapper{
+                position: relative;
+            }
+            .image-wrapper img{
+                height: 200px;
+                width: 200px;
+            }
+            .image-wrapper::after{
+                content:'';
+                height: 290px;
+                width: 290px;
+                background-color: pink;
+                display: inline-block;
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                z-index: -1;
+
+            }
+    </style>
+</head>
+<body>
+    <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae voluptatibus, provident ea ut pariatur mollitia, laboriosam sint tenetur cum magnam beatae explicabo repudiandae atque fuga consequatur est earum quibusdam similique, assumenda expedita.</p>
+     -->
+    <div class="image-wrapper">
+    <img src="./image/img4.JPG" alt="">
+    </div>
+</body>
+</html>

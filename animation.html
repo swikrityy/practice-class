@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .card{
+        height: 100px;
+        width: 150px;
+        background-color: pink;
+        margin: 10px;
+        animation-name: move;
+        animation-duration: 5s;
+        
+    }
+    #id1{
+       
+        animation-timing-function: ease-in-out ;
+        /* animation-iteration-count: infinite; */
+        animation-fill-mode: forwards;
+
+    }
+    #id2{
+        animation-timing-function: ease;
+        /* animation-iteration-count: 4; */
+        animation-fill-mode: backwards;
+
+    }
+    #id3{
+        animation-timing-function: ease-in;
+        animation-iteration-count: 3;
+        animation-fill-mode: both;
+    }
+    #id4{
+        animation-timing-function: linear;
+    }
+    #id5{
+        animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    }
+    
+
+    @keyframes move {
+        from{
+            transform: translateX(20px);
+        }
+        to{
+            transform: translateX(240px);
+        }
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="card" id="id1">ease in out</div>
+        <div class="card" id="id2">ease</div>
+        <div class="card" id="id3">ease-in</div>
+        <div class="card" id="id4">linear</div>
+        <div class="card" id="id5">cubic </div>
+        <div class="card" id="id6"></div>
+    </div>
+</body>
+</html>

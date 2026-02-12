@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card{
+        height: 100px;
+        width: 150px;
+        background-color: rgb(239, 153, 153);
+        margin: 10px;
+        }
+        .card1{
+            animation-direction: normal;
+            animation-duration: 2s;
+            animation-name:move;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+        }
+        .card2{
+            animation-direction: reverse;
+            animation-duration: 2s;
+            animation-name:move;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+        }
+        .card3{
+            animation-direction:alternate;
+            animation-duration: 2s;
+            animation-name:move;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+        }
+        .card4{
+            animation-direction:alternate-reverse;
+            animation-duration: 2s;
+            animation-name:move;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+        }
+
+         @keyframes move {
+        from{
+            transform: translateX(20px);
+        }
+        to{
+            transform: translateX(240px);
+        }
+    }
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card card1">normal</div>
+        <div class="card card2">reverse</div>
+        <div class="card card3">alternative</div>
+        <div class="card card4"> alternative reverse</div>
+    </div>
+</body>
+</html>

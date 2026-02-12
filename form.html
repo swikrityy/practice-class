@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form</title>
+
+<style>
+    /* ----------- Global Reset ----------- */
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body{
+        background: linear-gradient(135deg, #ffafc9, #ffd6e8);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* ----------- Form Container ----------- */
+    .form-section{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .Contact-form{
+        width: 450px;
+        background: white;
+        padding: 30px;
+        border-radius: 18px;
+        box-shadow: 0px 10px 35px rgba(0,0,0,0.2);
+        animation: slideUp 0.6s ease;
+    }
+
+    /* ----------- Inputs & Labels ----------- */
+    .Contact-form label{
+        font-weight: 600;
+        color: #444;
+        margin: 8px 0 5px;
+        display: block;
+    }
+
+    .Contact-form input,
+    .Contact-form select,
+    .Contact-form textarea{
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 2px solid #f3cce2;
+        border-radius: 10px;
+        background: #fff4fa;
+        transition: 0.3s;
+    }
+
+    .Contact-form input:focus,
+    .Contact-form select:focus,
+    .Contact-form textarea:focus{
+        border-color: #ff6ec7;
+        outline: none;
+        box-shadow: 0 0 8px rgba(255,110,199,0.5);
+    }
+
+    /* ----------- Radio & Checkbox ----------- */
+    .inline-options{
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .inline-options input{
+        width: auto;
+        margin-right: 4px;
+    }
+
+    /* ----------- Button Styling ----------- */
+    button{
+        width: 100%;
+        padding: 12px;
+        background: #ff6ec7;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 18px;
+        cursor: pointer;
+        transition: 0.3s ease;
+        font-weight: 600;
+        margin-top: 10px;
+    }
+
+    button:hover{
+        background: #ff4fb0;
+        transform: scale(1.05);
+        box-shadow: 0px 5px 15px rgba(255, 63, 176, 0.4);
+    }
+
+   
+
+</style>
+</head>
+<body>
+
+<div class="form-section">
+    <form class="Contact-form">
+        
+        <label>Name</label>
+        <input type="text" placeholder="Enter Your Name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter Your Email" required>
+
+        <label>number</label>
+        <input type="number" placeholder="enter your numver" id="number>"
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter Your Password" required>
+
+        <label>Choose a file</label>
+        <input type="file" required>
+
+        <label>Date</label>
+        <input type="date" required>
+
+        <label>Choose a country</label>
+        <select required>
+            <option value="">Select Country</option>
+            <option>Nepal</option>
+            <option>India</option>
+            <option>China</option>
+        </select>
+
+        <label>Gender</label>
+        <div class="inline-options">
+            <input type="radio" name="gender" value="male"> <span>Male</span>
+            <input type="radio" name="gender" value="female"> <span>Female</span>
+            <input type="radio" name="gender" value="other"> <span>Other</span>
+        </div>
+
+        <div class="inline-options">
+            <input type="checkbox" required>
+            <span>I agree to the terms & conditions</span>
+        </div>
+
+        <label>Message</label>
+        <textarea rows="5" placeholder="Write your message here..."></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>

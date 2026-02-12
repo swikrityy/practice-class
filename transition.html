@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .class{
+        height: 100px;
+        width: 100px;
+        background-color: pink;
+        transition-duration: 5s;
+        /* transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1); */
+        /* transition-timing-function: ease-in; */
+        /* transition-timing-function: ease-in-out;
+        transition-property: all;  */
+        transition: 1s all ease-in;
+
+
+    }
+    .class:hover{
+        background-color: rgb(236, 9, 47);
+        transform: scale(1.2);
+    }
+
+</style>
+<body>
+    <div class="class">
+
+    </div>
+</body>
+</html>

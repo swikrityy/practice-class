@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid</title>
+</head>
+<style>
+      *{
+        padding: 0;
+        margin: 0;
+      }
+      .container{
+        display: grid;
+        /* grid-template-columns:80% 20%; */
+        /* grid-template-columns: 1fr 1fr 1fr; */
+        /* grid-template-columns: repeat(4, 1fr); */
+        /* grid-template-columns: auto auto auto; */
+        grid-template-columns: repeat(3, 300px);
+        grid-template-rows: repeat(3, 1fr);
+        height: 100vh;
+        /* column-gap: 20px;
+        row-gap: 60px; */
+        gap: 20px 20px;
+        justify-content: space-between;
+        align-content: space-between;
+      }
+      .box{
+        border: 1px solid purple;
+       padding: 10px;
+      }
+      .box-1{
+        /* grid-column-start: 1;
+        grid-column-end: 3; */
+        grid-row-start: 1;
+        grid-row-end:4 ;
+        /* shortcut grid-row: 1/5; */
+        background-color: rgb(233, 217, 249);
+        /* justify-self: center;
+        align-self: center; */
+      }
+      .box-2{
+        grid-column: 2/4;
+      }
+      
+      .box-4{
+        /* grid-column-start: 2;
+        grid-column-end: 4; */
+        background-color: pink;
+      }
+      
+
+     
+</style>
+<body>
+    <div class="container">
+    <div class="box box-1">
+
+    </div>
+     <div class="box box-2">
+        
+    </div>
+     <div class="box box-3">
+        
+    </div>
+     <div class="box box-4">
+        
+    </div>
+     <div class="box box-5">
+        
+    </div>
+     <div class="box box-6">
+        
+    </div>
+    </div>
+</body>
+</html>
